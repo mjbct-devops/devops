@@ -1,0 +1,2 @@
+##podstawowa informacja
+Podstawowy plik
